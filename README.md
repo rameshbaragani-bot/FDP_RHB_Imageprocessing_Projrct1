@@ -1,1 +1,1 @@
-# FDP_RHB_Imageprocessing_Projrct1
+# FDP_RHB_Imageprocessing_Project1
